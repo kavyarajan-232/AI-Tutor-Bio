@@ -1,0 +1,45 @@
+<h1 style="color:white; position:absolute; top:20px;">
+AI Smart Biology Tutor
+</h1>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Tutor - Human Reproduction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage">
+    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" 
+     style="width:120px; margin-bottom:10px;">
+    <h2>AI Biology Tutor</h2>
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="password" placeholder="Password">
+    <button onclick="startTest()">Start Test</button>
+</div>
+
+<!-- TEST -->
+<div id="testPage" style="display:none;">
+    <h2>Initial Assessment</h2>
+    <div id="questionArea"></div>
+    <button onclick="submitTest()">Submit Test</button>
+</div>
+
+<!-- RESULT -->
+<div id="resultPage" style="display:none;">
+    <h2>Performance Analysis</h2>
+    <p id="scoreText"></p>
+    <p id="weakText"></p>
+    <button onclick="startPractice()">Practice Weak Topic</button>
+</div>
+
+<!-- PRACTICE -->
+<div id="practicePage" style="display:none;">
+    <h2>Personalized Practice</h2>
+    <div id="practiceArea"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
